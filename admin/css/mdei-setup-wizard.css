@@ -1,0 +1,47 @@
+.mdei-setup-wrap { max-width: 720px; margin: 40px auto; }
+.mdei-setup-container { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.08); overflow: hidden; }
+.mdei-setup-header { padding: 32px 40px 0; text-align: center; }
+.mdei-setup-header h1 { font-size: 28px; font-weight: 700; margin: 0 0 4px; color: #1e293b; }
+.mdei-setup-subtitle { color: #64748b; font-size: 15px; margin: 0; }
+.mdei-setup-steps { display: flex; align-items: center; justify-content: center; padding: 28px 40px 0; gap: 0; }
+.mdei-step { display: flex; align-items: center; gap: 8px; }
+.mdei-step-number { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; background: #e2e8f0; color: #64748b; }
+.mdei-step.active .mdei-step-number { background: #2563eb; color: #fff; }
+.mdei-step.completed .mdei-step-number { background: #16a34a; color: #fff; }
+.mdei-step-label { font-size: 13px; font-weight: 500; color: #64748b; }
+.mdei-step.active .mdei-step-label { color: #1e293b; font-weight: 600; }
+.mdei-step-connector { width: 48px; height: 2px; background: #e2e8f0; margin: 0 8px; }
+.mdei-step-connector.completed { background: #16a34a; }
+.mdei-setup-body { padding: 32px 40px 40px; }
+.mdei-setup-body h2 { font-size: 20px; font-weight: 600; margin: 0 0 8px; color: #1e293b; }
+.mdei-setup-body .description { color: #64748b; margin: 0 0 24px; }
+.mdei-field-group { margin-bottom: 16px; }
+.mdei-field-group label { display: block; font-weight: 500; font-size: 13px; color: #374151; margin-bottom: 4px; }
+.mdei-field-group input[type="text"],
+.mdei-field-group input[type="email"],
+.mdei-field-group input[type="tel"],
+.mdei-field-group input[type="number"],
+.mdei-field-group input[type="color"],
+.mdei-field-group select { width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; }
+.mdei-field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.mdei-field-row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.mdei-setup-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; padding-top: 24px; border-top: 1px solid #e5e7eb; }
+.mdei-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 24px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: none; border: none; }
+.mdei-btn-primary { background: #2563eb; color: #fff; }
+.mdei-btn-primary:hover { background: #1d4ed8; color: #fff; }
+.mdei-btn-secondary { background: #f1f5f9; color: #475569; }
+.mdei-btn-secondary:hover { background: #e2e8f0; color: #475569; }
+.mdei-btn-success { background: #16a34a; color: #fff; }
+.mdei-btn-success:hover { background: #15803d; color: #fff; }
+.mdei-toggle-row { display: flex; align-items: center; justify-content: space-between; padding: 16px; border: 1px solid #e5e7eb; border-radius: 8px; margin-bottom: 12px; }
+.mdei-toggle-row label { margin: 0; font-weight: 500; }
+.mdei-toggle-row .mdei-toggle-desc { font-size: 12px; color: #64748b; margin-top: 2px; }
+.mdei-toggle-switch { position: relative; width: 44px; height: 24px; flex-shrink: 0; }
+.mdei-toggle-switch input { opacity: 0; width: 0; height: 0; }
+.mdei-toggle-slider { position: absolute; inset: 0; background: #d1d5db; border-radius: 12px; cursor: pointer; transition: .2s; }
+.mdei-toggle-slider::before { content: ''; position: absolute; width: 18px; height: 18px; left: 3px; bottom: 3px; background: #fff; border-radius: 50%; transition: .2s; }
+.mdei-toggle-switch input:checked + .mdei-toggle-slider { background: #2563eb; }
+.mdei-toggle-switch input:checked + .mdei-toggle-slider::before { transform: translateX(20px); }
+.mdei-preview-box { background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 8px; padding: 20px; text-align: center; margin: 16px 0; }
+.mdei-preview-number { font-size: 24px; font-weight: 700; color: #1e293b; letter-spacing: 1px; }
+.mdei-color-preview { display: inline-block; width: 20px; height: 20px; border-radius: 4px; vertical-align: middle; margin-left: 8px; border: 1px solid #d1d5db; }

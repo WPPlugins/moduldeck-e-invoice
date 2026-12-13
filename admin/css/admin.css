@@ -1,0 +1,311 @@
+/**
+ * ModulDeck E-Invoice – Admin CSS
+ */
+
+/* ============================================
+   Allgemein
+   ============================================ */
+.mdei-dashboard, .mdei-settings, .mdei-export {
+    max-width: 1200px;
+}
+
+.mdei-page-desc {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+/* ============================================
+   Header
+   ============================================ */
+.mdei-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.mdei-header h1 {
+    margin: 0 0 2px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.mdei-header-count {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.mdei-header-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+.mdei-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.mdei-card h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 16px;
+    padding: 0;
+    color: #1e293b;
+}
+
+/* ============================================
+   Tabelle
+   ============================================ */
+.mdei-table {
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.mdei-table thead th {
+    background: #f8fafc;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+    padding: 10px 12px;
+}
+
+.mdei-table tbody td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.mdei-row-cancelled td {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+.mdei-row-storno td {
+    background: #fef2f2 !important;
+}
+
+/* ============================================
+   Badges
+   ============================================ */
+.mdei-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.mdei-badge-invoice {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.mdei-badge-storno {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.mdei-badge-ok {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.mdei-badge-cancelled {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+/* ============================================
+   Pagination
+   ============================================ */
+.mdei-pagination {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.mdei-pagination .page-numbers {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 0 2px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #475569;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    font-size: 13px;
+}
+
+.mdei-pagination .page-numbers.current {
+    background: #2563eb;
+    color: #fff;
+    border-color: #2563eb;
+}
+
+.mdei-pagination .page-numbers:hover:not(.current) {
+    background: #f1f5f9;
+}
+
+/* ============================================
+   Empty State
+   ============================================ */
+.mdei-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.mdei-empty-state h3 {
+    font-size: 18px;
+    color: #1e293b;
+    margin: 16px 0 8px;
+}
+
+.mdei-empty-state p {
+    color: #64748b;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* ============================================
+   Tabs (Settings)
+   ============================================ */
+.mdei-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e5e7eb;
+    margin-bottom: 24px;
+}
+
+.mdei-tab {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    cursor: pointer;
+    transition: color .15s, border-color .15s;
+}
+
+.mdei-tab:hover {
+    color: #1e293b;
+}
+
+.mdei-tab.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+    font-weight: 600;
+}
+
+.mdei-tab-content {
+    display: none;
+}
+
+.mdei-tab-content.active {
+    display: block;
+}
+
+/* ============================================
+   Export
+   ============================================ */
+.mdei-export-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 960px) {
+    .mdei-export-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.mdei-export-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.mdei-card-icon {
+    margin-bottom: 12px;
+}
+
+.mdei-export-form {
+    margin: 16px 0;
+}
+
+.mdei-export-form .mdei-field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.mdei-export-form .mdei-field-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.mdei-export-form .mdei-field-group input {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.mdei-export-details {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #f1f5f9;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.mdei-export-details ul {
+    margin: 8px 0 0 16px;
+    padding: 0;
+}
+
+.mdei-export-details li {
+    margin-bottom: 4px;
+}
+
+/* ============================================
+   Metabox WooCommerce
+   ============================================ */
+#mdei_invoice .inside {
+    padding: 0;
+}
+
+.mdei-generate-invoice {
+    width: 100%;
+    text-align: center;
+}
+
+/* ============================================
+   Notices
+   ============================================ */
+.mdei-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}

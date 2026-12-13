@@ -1,0 +1,33 @@
+{
+    "name": "moduldeck/e-invoice",
+    "description": "Deutsche Rechnungen für WooCommerce – ZUGFeRD 2.0 und XRechnung",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "ModulDeck",
+            "email": "support@moduldeck.de"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "horstoeko/zugferd": "^1.0",
+        "dompdf/dompdf": "^3.0"
+    },
+    "autoload": {
+        "classmap": [
+            "includes/",
+            "admin/",
+            "public/"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.0"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
